@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SarkariSahaya — Guide to Indian &amp; Karnataka Government Schemes</title>
+    <meta
+      name="description"
+      content="A simple, bilingual (English &amp; Kannada) citizen guide to Indian Central and Karnataka Government schemes, eligibility, documents, and official portals."
+    />
+    <meta property="og:title" content="SarkariSahaya — Guide to Indian Government Schemes" />
+    <meta
+      property="og:description"
+      content="Find government schemes you qualify for, check required documents, and apply safely through official portals."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Plus Jakarta Sans (Display), Public Sans (Civic Body), Noto Sans Kannada -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700&family=Public+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <!-- Skip link for keyboard accessibility -->
+    <a class="skip-link" href="#main-content" data-i18n="skipToMain">Skip to main content</a>
+
+    <!-- Clean 3-Zone Top Navigation Bar -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <!-- Zone 1: Single-line brand wordmark -->
+        <a href="#top" class="brand-mark" aria-label="SarkariSahaya Home">
+          <svg
+            class="brand-icon"
+            width="28"
+            height="28"
+            viewBox="0 0 28 28"
+            fill="none"
+            aria-hidden="true"
+          >
+            <rect width="28" height="28" rx="7" fill="currentColor" class="brand-icon-bg" />
+            <path d="M7 9.5H21V11.5H7V9.5Z" fill="#FB923C" />
+            <path d="M7 13H21V15H7V13Z" fill="#FFFFFF" />
+            <path d="M7 16.5H21V18.5H7V16.5Z" fill="#4ADE80" />
+            <circle cx="14" cy="14" r="2.1" fill="#0F2A56" stroke="#FFFFFF" stroke-width="0.9" />
+          </svg>
+          <span class="brand-text" data-i18n="brandName">SarkariSahaya</span>
+        </a>
+
+        <!-- Zone 2: Concise single-line navigation links -->
+        <nav class="main-nav" aria-label="Primary navigation" id="main-nav">
+          <a href="#schemes-section" class="nav-link" data-i18n="navBrowse">Browse</a>
+          <a href="#eligibility-section" class="nav-link" data-i18n="navEligibility">Eligibility</a>
+          <a href="#how-to-apply" class="nav-link" data-i18n="navHowToApply">How to Apply</a>
+          <a href="#faq-section" class="nav-link" data-i18n="navFaq">FAQ</a>
+          <a href="#schemes-section" class="nav-link" id="nav-saved-link" data-i18n="navSaved">
+            Saved (<span id="nav-saved-count">0</span>)
+          </a>
+        </nav>
+
+        <!-- Zone 3: Single primary action (+ mobile menu toggle) -->
+        <div class="header-actions">
+          <a href="#eligibility-section" class="btn btn-primary btn-header" data-i18n="headerCta">
+            Check Eligibility
+          </a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <div class="container mobile-drawer-inner">
+          <a href="#schemes-section" class="mobile-nav-link" data-i18n="navBrowse">Browse Schemes</a>
+          <a href="#eligibility-section" class="mobile-nav-link" data-i18n="navEligibility">Eligibility Checker</a>
+          <a href="#how-to-apply" class="mobile-nav-link" data-i18n="navHowToApply">How to Apply</a>
+          <a href="#faq-section" class="mobile-nav-link" data-i18n="navFaq">FAQ &amp; Safety</a>
+          <a href="#schemes-section" class="mobile-nav-link" id="mobile-saved-link">
+            <span data-i18n="navSavedLabel">Saved Schemes</span> (<span id="mobile-saved-count">0</span>)
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Utility Controls Strip (Language EN/ಕನ್ನಡ & Dark/Light Mode) -->
+      <div class="utility-bar" id="top">
+        <div class="container utility-inner">
+          <p class="utility-note" data-i18n="utilityNote">
+            Independent citizen guide · Always verify on official .gov.in portals
+          </p>
+          <div class="utility-controls">
+            <button
+              type="button"
+              class="utility-btn"
+              id="lang-toggle-btn"
+              aria-label="Switch language between English and Kannada"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M2 12h20" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+              <span id="lang-toggle-label">ಕನ್ನಡ</span>
+            </button>
+            <button
+              type="button"
+              class="utility-btn"
+              id="theme-toggle-btn"
+              aria-label="Toggle dark and light mode"
+            >
+              <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+              <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="5" />
+                <line x1="12" y1="1" x2="12" y2="3" />
+                <line x1="12" y1="21" x2="12" y2="23" />
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                <line x1="1" y1="12" x2="3" y2="12" />
+                <line x1="21" y1="12" x2="23" y2="12" />
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+              </svg>
+              <span id="theme-toggle-label" data-i18n="themeDark">Dark mode</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1. HERO SECTION -->
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="container">
+          <div class="hero-split">
+            <div class="hero-copy">
+              <p class="eyebrow" data-i18n="heroEyebrow">Central &amp; Karnataka Public Welfare Guide</p>
+              <h1 id="hero-title" class="hero-title" data-i18n="heroTitle">
+                Find the right government scheme for you and your family.
+              </h1>
+              <p class="hero-subtitle" data-i18n="heroSubtitle">
+                Plain-language guides covering benefits, eligibility, required documents, and direct official links — in English and Kannada.
+              </p>
+
+              <!-- Big Accessible Search Bar -->
+              <form class="hero-search" id="hero-search-form" role="search">
+                <label for="hero-search-input" class="sr-only" data-i18n="searchLabel">
+                  Search government schemes
+                </label>
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <input
+                  type="search"
+                  id="hero-search-input"
+                  class="hero-search-input"
+                  placeholder="Search PM-KISAN, Gruha Lakshmi, scholarship, pension..."
+                  autocomplete="off"
+                />
+                <button type="submit" class="btn btn-primary hero-search-btn" data-i18n="searchBtn">
+                  Search
+                </button>
+              </form>
+
+              <!-- Quick Category Filter Chips (interactive buttons) -->
+              <div class="quick-chips" role="group" aria-label="Quick category filters" id="hero-quick-chips">
+                <button type="button" class="chip-btn" data-category="Agriculture" data-i18n="catAgriculture">Agriculture</button>
+                <button type="button" class="chip-btn" data-category="Education" data-i18n="catEducation">Education</button>
+                <button type="button" class="chip-btn" data-category="Health" data-i18n="catHealth">Health</button>
+                <button type="button" class="chip-btn" data-category="Women & Child" data-i18n="catWomen">Women &amp; Child</button>
+                <button type="button" class="chip-btn" data-category="Housing" data-i18n="catHousing">Housing</button>
+                <button type="button" class="chip-btn" data-category="Business/MSME" data-i18n="catBusiness">Business/MSME</button>
+              </div>
+            </div>
+
+            <!-- Hero Editorial Visual with zero-broken-image fallback -->
+            <div class="hero-media">
+              <div class="hero-image-frame">
+                <img
+                  src="/src/assets/images/hero_civic_guide_1797699918293.jpg"
+                  alt="Indian citizens — a student, a farmer, and a senior couple — standing outside a sunlit civic service center"
+                  class="hero-image"
+                  referrerpolicy="no-referrer"
+                  loading="eager"
+                />
+                <div class="hero-image-scrim" aria-hidden="true"></div>
+                <p class="hero-image-caption" data-i18n="heroCaption">
+                  Built for students, farmers, women, workers, seniors, and small businesses.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-Column Full-Width Overview Strip -->
+          <dl class="stats-strip" aria-label="Guide summary">
+            <div class="stat-item">
+              <dt class="stat-label" data-i18n="statTotal">Listed Schemes</dt>
+              <dd class="stat-value tabular" id="stat-total-count">26</dd>
+            </div>
+            <div class="stat-item">
+              <dt class="stat-label" data-i18n="statBreakdown">Coverage</dt>
+              <dd class="stat-value tabular" id="stat-breakdown">19 Central · 7 KA</dd>
+            </div>
+            <div class="stat-item">
+              <dt class="stat-label" data-i18n="statCategories">Categories</dt>
+              <dd class="stat-value tabular">9</dd>
+            </div>
+            <div class="stat-item">
+              <dt class="stat-label" data-i18n="statPortals">Application Mode</dt>
+              <dd class="stat-value" data-i18n="statOfficial">Official .gov.in Portals</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- 2. BROWSE BY CATEGORY -->
+      <section class="section" id="categories-section" aria-labelledby="categories-title">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 id="categories-title" class="section-title" data-i18n="categoriesTitle">
+                Browse by category
+              </h2>
+              <p class="section-desc" data-i18n="categoriesDesc">
+                Pick a life area to see relevant Central and Karnataka State schemes.
+              </p>
+            </div>
+          </div>
+          <div class="categories-grid" id="categories-grid" role="list">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 & 4. FILTERS + SCHEME CARDS DIRECTORY -->
+      <section class="section section-alt" id="schemes-section" aria-labelledby="schemes-title">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 id="schemes-title" class="section-title" data-i18n="schemesTitle">
+                Explore government schemes
+              </h2>
+              <p class="section-desc" id="results-summary" aria-live="polite">
+                Loading schemes...
+              </p>
+            </div>
+            <div class="directory-toggles">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                id="toggle-saved-filter"
+                aria-pressed="false"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                </svg>
+                <span data-i18n="savedOnlyBtn">Saved Only</span>
+                (<span id="filter-saved-count" class="tabular">0</span>)
+              </button>
+              <button type="button" class="btn btn-ghost" id="reset-filters-btn" data-i18n="resetFilters">
+                Reset filters
+              </button>
+            </div>
+          </div>
+
+          <!-- Instant Filter Controls -->
+          <div class="filter-panel" role="region" aria-label="Scheme filters">
+            <div class="filter-group filter-search-group">
+              <label for="filter-search" class="filter-label" data-i18n="filterSearch">Search</label>
+              <input
+                type="search"
+                id="filter-search"
+                class="input-control"
+                placeholder="Name, benefit, keyword..."
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-category" class="filter-label" data-i18n="filterCategory">Category</label>
+              <select id="filter-category" class="input-control">
+                <option value="all" data-i18n="optAllCategories">All categories</option>
+                <option value="Education">Education</option>
+                <option value="Agriculture">Agriculture</option>
+                <option value="Health">Health</option>
+                <option value="Women & Child">Women &amp; Child</option>
+                <option value="Housing">Housing</option>
+                <option value="Employment & Skills">Employment &amp; Skills</option>
+                <option value="Senior Citizens">Senior Citizens</option>
+                <option value="Business/MSME">Business/MSME</option>
+                <option value="Disability">Disability</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-beneficiary" class="filter-label" data-i18n="filterBeneficiary">Beneficiary</label>
+              <select id="filter-beneficiary" class="input-control">
+                <option value="all" data-i18n="optAllPeople">Everyone</option>
+                <option value="students">Students</option>
+                <option value="farmers">Farmers</option>
+                <option value="women">Women</option>
+                <option value="pregnant women">Pregnant Women</option>
+                <option value="senior citizens">Senior Citizens</option>
+                <option value="workers">Workers</option>
+                <option value="people with disabilities">People with Disabilities</option>
+                <option value="small business">Small Business / Vendors</option>
+                <option value="low-income families">Low-Income Families</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-helptype" class="filter-label" data-i18n="filterHelpType">Help Type</label>
+              <select id="filter-helptype" class="input-control">
+                <option value="all" data-i18n="optAllHelp">All types</option>
+                <option value="money">Direct Money (DBT)</option>
+                <option value="loan">Loan / Credit</option>
+                <option value="subsidy">Subsidy / Free Service</option>
+                <option value="insurance">Insurance</option>
+                <option value="pension">Pension</option>
+                <option value="scholarship">Scholarship</option>
+                <option value="housing">Housing</option>
+                <option value="food">Food Support</option>
+                <option value="skill training">Skill Training</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label" data-i18n="filterLevel">Government Level</span>
+              <div class="segmented-control" role="group" aria-label="Government level filter" id="level-segmented">
+                <button type="button" class="seg-btn active" data-level="all" data-i18n="levelAll">All</button>
+                <button type="button" class="seg-btn" data-level="central" data-i18n="levelCentral">Central</button>
+                <button type="button" class="seg-btn" data-level="state" data-i18n="levelState">Karnataka</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Scheme Cards Grid (starts with skeleton placeholders until JSON loads) -->
+          <div class="schemes-grid" id="schemes-grid" aria-live="polite">
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+          </div>
+
+          <!-- Error / Empty States -->
+          <div class="empty-state" id="empty-state" hidden>
+            <h3 data-i18n="emptyTitle">No matching schemes found</h3>
+            <p data-i18n="emptyDesc">Try clearing a filter or searching with a broader word like "loan", "farmer", or "student".</p>
+            <button type="button" class="btn btn-primary" id="empty-reset-btn" data-i18n="resetFilters">
+              Reset filters
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. "AM I ELIGIBLE?" MINI TOOL -->
+      <section class="section" id="eligibility-section" aria-labelledby="eligibility-title">
+        <div class="container">
+          <div class="eligibility-layout">
+            <div class="eligibility-intro">
+              <p class="eyebrow" data-i18n="eligEyebrow">Quick Self-Check</p>
+              <h2 id="eligibility-title" class="section-title" data-i18n="eligTitle">
+                Am I Eligible?
+              </h2>
+              <p class="section-desc" data-i18n="eligDesc">
+                Enter basic details below to see schemes you may qualify for, along with a clear reason for each match. No data leaves your device.
+              </p>
+
+              <form id="eligibility-form" class="eligibility-form" novalidate>
+                <div class="form-grid">
+                  <div class="form-field">
+                    <label for="elig-age" class="filter-label" data-i18n="eligAge">Age (years)</label>
+                    <input
+                      type="number"
+                      id="elig-age"
+                      class="input-control tabular"
+                      min="0"
+                      max="120"
+                      placeholder="e.g. 28"
+                      value="28"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-field">
+                    <label for="elig-gender" class="filter-label" data-i18n="eligGender">Gender</label>
+                    <select id="elig-gender" class="input-control">
+                      <option value="any" data-i18n="optPreferNot">Prefer not to say / Any</option>
+                      <option value="female" data-i18n="optFemale">Female</option>
+                      <option value="male" data-i18n="optMale">Male</option>
+                      <option value="other" data-i18n="optOther">Other / Transgender</option>
+                    </select>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="elig-occupation" class="filter-label" data-i18n="eligOccupation">Occupation</label>
+                    <select id="elig-occupation" class="input-control">
+                      <option value="student">Student</option>
+                      <option value="farmer">Farmer</option>
+                      <option value="worker">Daily-wage / Unorganized Worker</option>
+                      <option value="small business">Small Business / Street Vendor</option>
+                      <option value="homemaker">Homemaker</option>
+                      <option value="unemployed">Unemployed / Job Seeker</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="elig-income" class="filter-label" data-i18n="eligIncome">Annual Family Income (₹)</label>
+                    <input
+                      type="number"
+                      id="elig-income"
+                      class="input-control tabular"
+                      min="0"
+                      step="10000"
+                      placeholder="e.g. 180000"
+                      value="180000"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-field">
+                    <label for="elig-category" class="filter-label" data-i18n="eligCategory">Category</label>
+                    <select id="elig-category" class="input-control">
+                      <option value="General">General</option>
+                      <option value="OBC">OBC</option>
+                      <option value="SC">SC</option>
+                      <option value="ST">ST</option>
+                    </select>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="elig-state" class="filter-label" data-i18n="eligState">State</label>
+                    <select id="elig-state" class="input-control">
+                      <option value="Karnataka">Karnataka</option>
+                      <option value="Other">Other Indian State / UT</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="elig-actions">
+                  <button type="submit" class="btn btn-primary" data-i18n="eligSubmit">
+                    Show matching schemes
+                  </button>
+                  <button type="button" class="btn btn-ghost" id="elig-clear-btn" data-i18n="eligClear">
+                    Clear results
+                  </button>
+                </div>
+                <p class="form-hint" data-i18n="eligDisclaimer">
+                  This is a preliminary guide only. Final eligibility is verified by the concerned government department.
+                </p>
+              </form>
+            </div>
+
+            <div class="eligibility-results-wrap" aria-live="polite">
+              <div class="elig-results-header">
+                <h3 id="elig-results-heading" data-i18n="eligResultsTitle">Your matched schemes</h3>
+                <span id="elig-results-count" class="muted tabular"></span>
+              </div>
+              <div id="eligibility-results" class="eligibility-results">
+                <p class="muted" data-i18n="eligPrompt">
+                  Fill in your details and click "Show matching schemes" to see personalized suggestions.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. HOW TO APPLY GUIDE + COMMON DOCUMENTS -->
+      <section class="section section-alt" id="how-to-apply" aria-labelledby="guide-title">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 id="guide-title" class="section-title" data-i18n="guideTitle">
+                How to apply in 4 simple steps
+              </h2>
+              <p class="section-desc" data-i18n="guideDesc">
+                Most Central and Karnataka schemes follow the same straightforward process.
+              </p>
+            </div>
+          </div>
+
+          <ol class="steps-grid">
+            <li class="step-card">
+              <span class="step-num tabular">01</span>
+              <h3 class="step-title" data-i18n="step1Title">Check eligibility first</h3>
+              <p class="step-text" data-i18n="step1Text">
+                Read the scheme's income, age, and state rules carefully before collecting documents or applying.
+              </p>
+            </li>
+            <li class="step-card">
+              <span class="step-num tabular">02</span>
+              <h3 class="step-title" data-i18n="step2Title">Keep key documents ready</h3>
+              <p class="step-text" data-i18n="step2Text">
+                Ensure your name and date of birth match across Aadhaar, bank passbook, and ration or income certificates.
+              </p>
+            </li>
+            <li class="step-card">
+              <span class="step-num tabular">03</span>
+              <h3 class="step-title" data-i18n="step3Title">Apply only on official portals</h3>
+              <p class="step-text" data-i18n="step3Text">
+                Use official .gov.in / .nic.in websites or authorized Grama One, Karnataka One, or CSC centres.
+              </p>
+            </li>
+            <li class="step-card">
+              <span class="step-num tabular">04</span>
+              <h3 class="step-title" data-i18n="step4Title">Save receipt &amp; track status</h3>
+              <p class="step-text" data-i18n="step4Text">
+                Keep your acknowledgment number safe to check approval updates and Aadhaar-linked DBT transfers.
+              </p>
+            </li>
+          </ol>
+
+          <div class="docs-checklist">
+            <h3 class="docs-heading" data-i18n="commonDocsTitle">Common documents you may need</h3>
+            <ul class="docs-grid">
+              <li class="doc-item">
+                <strong data-i18n="docAadhaar">Aadhaar Card</strong>
+                <span data-i18n="docAadhaarDesc">Linked with an active mobile number for OTP and e-KYC.</span>
+              </li>
+              <li class="doc-item">
+                <strong data-i18n="docBank">Bank Passbook</strong>
+                <span data-i18n="docBankDesc">Aadhaar-seeded (DBT enabled) savings account in beneficiary's name.</span>
+              </li>
+              <li class="doc-item">
+                <strong data-i18n="docRation">Ration Card</strong>
+                <span data-i18n="docRationDesc">BPL, APL, or Antyodaya card showing family members.</span>
+              </li>
+              <li class="doc-item">
+                <strong data-i18n="docIncome">Income Certificate</strong>
+                <span data-i18n="docIncomeDesc">Issued by Tahsildar / Nada Kacheri with valid RD number.</span>
+              </li>
+              <li class="doc-item">
+                <strong data-i18n="docCaste">Caste / Disability Certificate</strong>
+                <span data-i18n="docCasteDesc">Required for reserved category scholarships, quotas, or UDID benefits.</span>
+              </li>
+              <li class="doc-item">
+                <strong data-i18n="docLand">Land or Study Records</strong>
+                <span data-i18n="docLandDesc">RTC/Pahani for farm schemes; mark sheets and fee receipts for scholarships.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. SCAM WARNING + FAQ -->
+      <section class="section" id="faq-section" aria-labelledby="faq-title">
+        <div class="container faq-container">
+          <!-- High-visibility Scam Warning Callout (clean hairline border, no thick left bar) -->
+          <div class="scam-warning" role="alert">
+            <svg class="warning-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <line x1="12" y1="8" x2="12" y2="12" />
+              <line x1="12" y1="16" x2="12.01" y2="16" />
+            </svg>
+            <div>
+              <h2 class="warning-title" data-i18n="scamTitle">
+                Scam warning: Never pay anyone to apply
+              </h2>
+              <p class="warning-text" data-i18n="scamText">
+                Government scheme applications are free on official .gov.in and .nic.in portals. Never share your OTP, ATM PIN, or bank password with strangers calling about "guaranteed approval" or "bonus transfers."
+              </p>
+            </div>
+          </div>
+
+          <div class="section-header faq-header">
+            <h2 id="faq-title" class="section-title" data-i18n="faqTitle">
+              Frequently asked questions
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary data-i18n="faq1Q">Do I need to pay any fee or agent commission to apply?</summary>
+              <p data-i18n="faq1A">
+                No. Applying online on official portals is free. If you visit an authorized Grama One, Karnataka One, or CSC centre for help filling forms, only pay the small government-prescribed service fee and always ask for a printed receipt.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq2Q">How do I check if a website is genuinely official?</summary>
+              <p data-i18n="faq2A">
+                Official Indian government portals almost always end in .gov.in or .nic.in. Beware of suspicious links received on WhatsApp, SMS, or social media asking for upfront registration fees or card details.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq3Q">What is Aadhaar-seeding (DBT) and why does it matter?</summary>
+              <p data-i18n="faq3A">
+                Most cash benefits such as PM-KISAN, Gruha Lakshmi, and scholarships are sent directly using your Aadhaar number mapped to your bank account via NPCI. Ask your bank branch to confirm Aadhaar-DBT seeding if payments fail.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq4Q">Are the amounts and deadlines on SarkariSahaya always final?</summary>
+              <p data-i18n="faq4A">
+                Governments periodically revise income ceilings, interest rates, and application windows. Use the "Last verified" date as a reference and always confirm current rules on the official portal link provided in each scheme.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq5Q">How are my saved bookmarks stored?</summary>
+              <p data-i18n="faq5A">
+                Bookmarks are saved privately inside your own browser using localStorage. We do not require an account, password, or Aadhaar number to use SarkariSahaya.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 9. FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <p class="footer-brand" data-i18n="brandName">SarkariSahaya</p>
+            <p class="footer-disclaimer" data-i18n="footerDisclaimer">
+              SarkariSahaya is an independent informational guide built to help citizens discover government welfare schemes easily. It is not affiliated with any government department or agency.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading" data-i18n="footerPortals">Official Portals</h3>
+            <ul class="footer-links">
+              <li><a href="https://www.myscheme.gov.in/" target="_blank" rel="noopener noreferrer">myscheme.gov.in ↗</a></li>
+              <li><a href="https://www.india.gov.in/" target="_blank" rel="noopener noreferrer">india.gov.in ↗</a></li>
+              <li><a href="https://sevasindhu.karnataka.gov.in/" target="_blank" rel="noopener noreferrer">sevasindhu.karnataka.gov.in ↗</a></li>
+              <li><a href="https://www.umang.gov.in/" target="_blank" rel="noopener noreferrer">umang.gov.in ↗</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading" data-i18n="footerFeedback">Contact / Suggest a correction</h3>
+            <form id="feedback-form" class="feedback-form" novalidate>
+              <label for="feedback-message" class="sr-only" data-i18n="feedbackLabel">Your feedback or scheme update</label>
+              <input
+                type="text"
+                id="feedback-message"
+                class="input-control footer-input"
+                placeholder="Report an outdated link or suggest a scheme..."
+                required
+                minlength="6"
+              />
+              <button type="submit" class="btn btn-secondary" data-i18n="feedbackBtn">Send note</button>
+            </form>
+            <p class="feedback-status" id="feedback-status" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p data-i18n="footerCopy">© 2026 SarkariSahaya. Informational use only — verify details on official portals.</p>
+          <p><a href="#site-header" data-i18n="backToTop">Back to top ↑</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- 5. SCHEME DETAIL MODAL -->
+    <div
+      class="modal-backdrop"
+      id="detail-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal-dialog modal-lg">
+        <div class="modal-header">
+          <div class="modal-title-wrap">
+            <p class="meta-line" id="modal-meta"></p>
+            <h2 id="modal-title" class="modal-title"></h2>
+          </div>
+          <button type="button" class="icon-close-btn" id="detail-close-btn" aria-label="Close scheme details">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-body" id="modal-body">
+          <!-- Populated dynamically by script.js -->
+        </div>
+
+        <div class="modal-footer" id="modal-footer">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- FLOATING COMPARE TRAY (shown only when >= 1 scheme selected) -->
+    <div class="compare-tray" id="compare-tray" role="region" aria-label="Scheme comparison bar" hidden>
+      <div class="container compare-tray-inner">
+        <div class="compare-tray-info">
+          <strong id="compare-tray-count" class="tabular">0/3 selected</strong>
+          <span class="compare-tray-names" id="compare-tray-names"></span>
+        </div>
+        <div class="compare-tray-actions">
+          <button type="button" class="btn btn-ghost btn-sm" id="compare-clear-btn" data-i18n="clearBtn">Clear</button>
+          <button type="button" class="btn btn-primary btn-sm" id="compare-open-btn" data-i18n="compareNowBtn">Compare side by side</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SIDE-BY-SIDE COMPARE MODAL -->
+    <div
+      class="modal-backdrop"
+      id="compare-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="compare-modal-title"
+      hidden
+    >
+      <div class="modal-dialog modal-xl">
+        <div class="modal-header">
+          <h2 id="compare-modal-title" class="modal-title" data-i18n="compareModalTitle">
+            Compare schemes side by side
+          </h2>
+          <button type="button" class="icon-close-btn" id="compare-close-btn" aria-label="Close comparison dialog">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+        <div class="modal-body" id="compare-modal-body">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtle Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>

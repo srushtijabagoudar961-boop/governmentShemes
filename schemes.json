@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "nameKannada": "ಪಿಎಂ-ಕಿಸಾನ್ (ಪ್ರಧಾನ ಮಂತ್ರಿ ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ)",
+    "level": "central",
+    "category": "Agriculture",
+    "helpType": "money",
+    "beneficiaries": ["farmers", "rural families"],
+    "benefitBadge": "₹6,000 / year",
+    "shortDescription": "Direct income support paid into the bank accounts of eligible landholding farmer families across India.",
+    "benefits": "₹6,000 per year provided in three equal installments of ₹2,000 each via Direct Benefit Transfer (DBT).",
+    "eligibility": [
+      "Landholding farmer family with cultivable land recorded in their name.",
+      "Must complete mandatory e-KYC and link bank account with Aadhaar.",
+      "Institutional landholders, income tax payers, and constitutional post holders are excluded (check official site for full exclusion list)."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Land ownership records (RTC / Pahani)",
+      "Aadhaar-seeded bank passbook",
+      "Mobile number linked with Aadhaar for OTP"
+    ],
+    "howToApply": [
+      "Visit the official PM-KISAN portal (pmkisan.gov.in) or nearest Common Service Centre (CSC).",
+      "Choose 'New Farmer Registration' and enter your Aadhaar number and mobile number.",
+      "Fill in state, district, bank, and landholding details carefully.",
+      "Complete e-KYC online and note your registration number to track payment status."
+    ],
+    "officialLink": "https://pmkisan.gov.in/",
+    "helpline": "155261 / 011-24300606",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["farmer"],
+      "genders": ["any"],
+      "minAge": 18,
+      "maxAge": 120,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "pm-fby",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "nameKannada": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಫಸಲ್ ಬಿಮಾ ಯೋಜನೆ (ಪಿಎಂಎಫ್‌ಬಿವೈ)",
+    "level": "central",
+    "category": "Agriculture",
+    "helpType": "insurance",
+    "beneficiaries": ["farmers"],
+    "benefitBadge": "Crop insurance cover",
+    "shortDescription": "Affordable crop insurance protecting farmers against financial loss from natural calamities, pests, and diseases.",
+    "benefits": "Low maximum farmer premium share: 2% for Kharif crops, 1.5% for Rabi crops, and 5% for annual commercial/horticultural crops. Remaining premium is subsidized by the government.",
+    "eligibility": [
+      "All farmers including sharecroppers and tenant farmers growing notified crops in notified areas.",
+      "Must enroll before the seasonal cut-off date for Kharif or Rabi."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Land records (RTC / Pahani) or tenancy agreement",
+      "Bank passbook details",
+      "Sowing certificate / crop declaration"
+    ],
+    "howToApply": [
+      "Visit pmfby.gov.in, your bank branch, or a nearby CSC / Raitha Samparka Kendra.",
+      "Select your state, season, district, and notified crop.",
+      "Upload land/sowing details and pay only the farmer share of the premium.",
+      "Save the policy receipt and report any crop loss within 72 hours via the portal or helpline."
+    ],
+    "officialLink": "https://pmfby.gov.in/",
+    "helpline": "14447",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["farmer"],
+      "genders": ["any"],
+      "minAge": 18,
+      "maxAge": 120,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "kcc",
+    "name": "Kisan Credit Card (KCC)",
+    "nameKannada": "ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (ಕೆಸಿಸಿ)",
+    "level": "central",
+    "category": "Agriculture",
+    "helpType": "loan",
+    "beneficiaries": ["farmers", "dairy & fishery workers"],
+    "benefitBadge": "Low-interest farm credit",
+    "shortDescription": "Timely short-term credit card for farmers to meet crop cultivation, dairy, poultry, and fishery expenses.",
+    "benefits": "Revolving short-term credit facility with government interest subvention on timely repayment. Check official site for latest interest rates and collateral-free limits.",
+    "eligibility": [
+      "Individual or joint cultivator farmers, tenant farmers, oral lessees, and sharecroppers.",
+      "Self-help groups (SHGs) or joint liability groups engaged in farming or allied activities (dairy, fisheries, animal husbandry)."
+    ],
+    "documents": [
+      "Aadhaar Card / PAN Card",
+      "Address proof",
+      "Land documents (RTC / Pahani)",
+      "Passport-size photographs"
+    ],
+    "howToApply": [
+      "Visit your nearest public sector, regional rural, or cooperative bank branch (or CSC).",
+      "Fill out the Kisan Credit Card application form with cropping pattern details.",
+      "Submit KYC and land records for verification by the bank.",
+      "Once approved, collect your KCC card and passbook."
+    ],
+    "officialLink": "https://www.myscheme.gov.in/schemes/kcc",
+    "helpline": "Check your bank branch",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["farmer"],
+      "genders": ["any"],
+      "minAge": 18,
+      "maxAge": 75,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "ayushman-bharat",
+    "name": "Ayushman Bharat PM-JAY",
+    "nameKannada": "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ಪಿಎಂ-ಜೆಎವೈ",
+    "level": "central",
+    "category": "Health",
+    "helpType": "insurance",
+    "beneficiaries": ["low-income families", "senior citizens", "workers"],
+    "benefitBadge": "Up to ₹5 lakh / year",
+    "shortDescription": "Cashless secondary and tertiary hospital care cover for eligible families at empanelled public and private hospitals.",
+    "benefits": "Health insurance cover up to ₹5 lakh per family per year for hospitalization, surgeries, diagnostics, and follow-up care. Check official site for latest senior citizen (70+) coverage details.",
+    "eligibility": [
+      "Families identified under SECC deprivation criteria or enrolled in state partner health schemes (such as Ayushman Bharat – Arogya Karnataka).",
+      "Check beneficiary eligibility online by mobile number or ration card."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Ration Card / Family ID",
+      "Registered mobile number"
+    ],
+    "howToApply": [
+      "Visit beneficiary.nha.gov.in or pmjay.gov.in and click 'Am I Eligible'.",
+      "Sign in with your mobile number and search using your state, Aadhaar, or ration card number.",
+      "If eligible, complete e-KYC to generate your Ayushman Card (or visit a CSC / hospital Aarogya Mitra desk).",
+      "Show the card at any empanelled hospital for cashless treatment."
+    ],
+    "officialLink": "https://pmjay.gov.in/",
+    "helpline": "14555",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["any"],
+      "genders": ["any"],
+      "minAge": 0,
+      "maxAge": 120,
+      "maxIncome": 300000,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "pmbjp",
+    "name": "PM Bhartiya Janaushadhi Pariyojana (PMBJP)",
+    "nameKannada": "ಪಿಎಂ ಭಾರತೀಯ ಜನೌಷಧಿ ಪರಿಯೋಜನೆ",
+    "level": "central",
+    "category": "Health",
+    "helpType": "subsidy",
+    "beneficiaries": ["all citizens", "senior citizens", "families"],
+    "benefitBadge": "Affordable generic medicines",
+    "shortDescription": "Quality-tested generic medicines sold at substantially lower prices than branded equivalents at Jan Aushadhi Kendras.",
+    "benefits": "Lower out-of-pocket costs on essential medicines, surgical supplies, and nutraceuticals across thousands of government-backed pharmacies. No income cap for buying medicines.",
+    "eligibility": [
+      "Open to every Indian citizen — no registration or income limit required to purchase medicines.",
+      "Bring a valid doctor's prescription for prescription medicines."
+    ],
+    "documents": [
+      "Doctor's prescription (for prescription-only medicines)",
+      "No ID card needed for general purchase"
+    ],
+    "howToApply": [
+      "Locate the nearest Jan Aushadhi Kendra via janaushadhi.gov.in or the Jan Aushadhi Sugam mobile app.",
+      "Carry your doctor's prescription listing the generic salt names.",
+      "Verify medicine stock and batch details directly at the counter.",
+      "Pay the printed MRP and collect your receipt."
+    ],
+    "officialLink": "https://janaushadhi.gov.in/",
+    "helpline": "1800-180-8080",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["any"],
+      "genders": ["any"],
+      "minAge": 0,
+      "maxAge": 120,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "pmay",
+    "name": "Pradhan Mantri Awas Yojana (PMAY)",
+    "nameKannada": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಆವಾಸ್ ಯೋಜನೆ (ಪಿಎಂಎವೈ)",
+    "level": "central",
+    "category": "Housing",
+    "helpType": "housing",
+    "beneficiaries": ["low-income families", "rural families", "women"],
+    "benefitBadge": "Housing subsidy",
+    "shortDescription": "Financial assistance to help eligible homeless or kutcha-house families build or buy a permanent (pucca) home.",
+    "benefits": "Direct financial grant for house construction or interest subsidy on home loans depending on urban (PMAY-U) or rural (PMAY-G) stream. Check official site for latest PMAY-U 2.0 and PMAY-G amounts.",
+    "eligibility": [
+      "Family must not own a pucca house anywhere in India.",
+      "Income category must fall within eligible EWS, LIG, or rural priority list criteria.",
+      "Preference is given to adult female ownership or co-ownership."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Income certificate",
+      "Bank passbook",
+      "Land ownership or allotment documents (if constructing)",
+      "Self-declaration of not owning a pucca house"
+    ],
+    "howToApply": [
+      "Visit pmaymis.gov.in (Urban) or pmayg.nic.in (Rural) to check current registration windows.",
+      "Verify Aadhaar and complete the eligibility assessment form online or at your Gram Panchayat / Urban Local Body.",
+      "Upload required income and household proof.",
+      "Track approval and installment release on the official portal."
+    ],
+    "officialLink": "https://pmaymis.gov.in/",
+    "helpline": "011-23060484",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["worker", "farmer", "homemaker", "small business", "unemployed"],
+      "genders": ["any"],
+      "minAge": 18,
+      "maxAge": 120,
+      "maxIncome": 600000,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "gruha-jyothi",
+    "name": "Gruha Jyothi Scheme (Karnataka)",
+    "nameKannada": "ಗೃಹ ಜ್ಯೋತಿ ಯೋಜನೆ (ಕರ್ನಾಟಕ)",
+    "level": "state",
+    "category": "Housing",
+    "helpType": "subsidy",
+    "beneficiaries": ["families", "workers", "senior citizens"],
+    "benefitBadge": "Up to 200 units free",
+    "shortDescription": "Karnataka state guarantee providing free domestic electricity up to 200 units per month based on eligible usage.",
+    "benefits": "Subsidized/zero electricity bill up to 200 units per month (calculated from average consumption plus 10% buffer, capped at 200 units). Check official site for latest tenant and new-meter rules.",
+    "eligibility": [
+      "Resident domestic household in Karnataka with a valid ESCOM electricity meter.",
+      "Applicable to domestic residential connections only (one meter per beneficiary).",
+      "Tenants with valid rental/address proof can also apply."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Latest electricity bill (Account ID / RR Number)",
+      "Rental agreement (if tenant)",
+      "Mobile number for OTP verification"
+    ],
+    "howToApply": [
+      "Go to the official Seva Sindhu Guarantee portal (sevasindhugs.karnataka.gov.in).",
+      "Select 'Gruha Jyothi' and choose your ESCOM provider (BESCOM, HESCOM, GESCOM, MESCOM, or CESC).",
+      "Enter your Account ID, link Aadhaar via OTP, and submit the declaration.",
+      "Save the acknowledgment slip for future reference."
+    ],
+    "officialLink": "https://sevasindhugs.karnataka.gov.in/",
+    "helpline": "1912",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["any"],
+      "genders": ["any"],
+      "minAge": 18,
+      "maxAge": 120,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["Karnataka"]
+    }
+  },
+  {
+    "id": "sukanya-samriddhi",
+    "name": "Sukanya Samriddhi Yojana (SSY)",
+    "nameKannada": "ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಯೋಜನೆ",
+    "level": "central",
+    "category": "Women & Child",
+    "helpType": "money",
+    "beneficiaries": ["women", "girl children", "families"],
+    "benefitBadge": "High-interest savings",
+    "shortDescription": "Government-backed small savings account to build a secure education and future fund for a girl child.",
+    "benefits": "Attractive government-notified interest rate with tax benefits under applicable rules. Check official India Post or RBI site for the current quarterly interest rate and deposit limits.",
+    "eligibility": [
+      "Opened by a parent or legal guardian in the name of a girl child below 10 years of age.",
+      "Maximum two accounts per family (exceptions apply for twins/triplets)."
+    ],
+    "documents": [
+      "Birth certificate of the girl child",
+      "Aadhaar / PAN / ID proof of parent or guardian",
+      "Address proof of parent or guardian",
+      "Passport-size photographs"
+    ],
+    "howToApply": [
+      "Visit any India Post office or authorized public/private sector bank branch.",
+      "Request the Sukanya Samriddhi Yojana account opening form.",
+      "Submit the birth certificate, guardian KYC, and initial deposit.",
+      "Collect your passbook and keep making annual deposits up to the permitted tenure."
+    ],
+    "officialLink": "https://www.indiapost.gov.in/",
+    "helpline": "1800-266-6868",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["any"],
+      "genders": ["female"],
+      "minAge": 0,
+      "maxAge": 10,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "pm-ujjwala",
+    "name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "nameKannada": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಉಜ್ವಲ ಯೋಜನೆ",
+    "level": "central",
+    "category": "Women & Child",
+    "helpType": "subsidy",
+    "beneficiaries": ["women", "low-income families"],
+    "benefitBadge": "Free LPG connection",
+    "shortDescription": "Deposit-free clean cooking LPG gas connection for adult women of eligible low-income households.",
+    "benefits": "Deposit-free LPG connection along with targeted per-cylinder refill subsidy (check official site for current refill subsidy amount and annual cylinder cap).",
+    "eligibility": [
+      "Adult woman (18+) belonging to an eligible poor household (SC/ST, PMAY-G, AAY, forest dwellers, or meeting deprivation criteria).",
+      "Household must not already have an existing LPG connection."
+    ],
+    "documents": [
+      "Aadhaar Card of the adult woman",
+      "Ration Card / Family composition document",
+      "Bank passbook",
+      "Passport-size photograph"
+    ],
+    "howToApply": [
+      "Visit pmuy.gov.in or your nearest Indane, HP Gas, or Bharatgas distributor.",
+      "Complete the Ujjwala 2.0 application form and e-KYC.",
+      "Submit Aadhaar, ration card, and bank account details.",
+      "After verification, receive your LPG cylinder and regulator from the distributor."
+    ],
+    "officialLink": "https://www.pmuy.gov.in/",
+    "helpline": "1800-266-6696",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["homemaker", "worker", "farmer", "unemployed"],
+      "genders": ["female"],
+      "minAge": 18,
+      "maxAge": 120,
+      "maxIncome": 250000,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "gruha-lakshmi",
+    "name": "Gruha Lakshmi Scheme (Karnataka)",
+    "nameKannada": "ಗೃಹ ಲಕ್ಷ್ಮೀ ಯೋಜನೆ (ಕರ್ನಾಟಕ)",
+    "level": "state",
+    "category": "Women & Child",
+    "helpType": "money",
+    "beneficiaries": ["women", "families"],
+    "benefitBadge": "₹2,000 / month",
+    "shortDescription": "Monthly direct bank transfer supporting the woman head of eligible households in Karnataka.",
+    "benefits": "₹2,000 per month transferred directly via DBT to the bank account of the designated woman head of household.",
+    "eligibility": [
+      "Must be listed as the woman head of the family on a Karnataka APL, BPL, or Antyodaya ration card.",
+      "Neither the woman nor her husband should be an income tax payer or GST filer (check official site for latest rules)."
+    ],
+    "documents": [
+      "Karnataka Ration Card (APL/BPL/Antyodaya)",
+      "Aadhaar Card of beneficiary and spouse",
+      "Aadhaar-linked bank passbook",
+      "Registered mobile number"
+    ],
+    "howToApply": [
+      "Visit Seva Sindhu (sevasindhugs.karnataka.gov.in) or a nearby Grama One, Bengaluru One, Karnataka One, or Bapuji Seva Kendra.",
+      "Verify your ration card and Aadhaar details.",
+      "Complete bank account seeding check and submit your free registration.",
+      "Save the acknowledgment message to track monthly DBT transfers."
+    ],
+    "officialLink": "https://sevasindhugs.karnataka.gov.in/",
+    "helpline": "1902",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["any"],
+      "genders": ["female"],
+      "minAge": 18,
+      "maxAge": 120,
+      "maxIncome": 250000,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["Karnataka"]
+    }
+  },
+  {
+    "id": "shakti-karnataka",
+    "name": "Shakti Scheme (Karnataka)",
+    "nameKannada": "ಶಕ್ತಿ ಯೋಜನೆ (ಕರ್ನಾಟಕ)",
+    "level": "state",
+    "category": "Women & Child",
+    "helpType": "subsidy",
+    "beneficiaries": ["women", "students", "workers"],
+    "benefitBadge": "Free bus travel",
+    "shortDescription": "Free travel for women and girl residents of Karnataka in state-run non-luxury public buses.",
+    "benefits": "Zero-fare travel within Karnataka borders on ordinary and express buses operated by KSRTC, BMTC, NWKRTC, and KKRTC (excludes AC and luxury sleeper services).",
+    "eligibility": [
+      "Women, girl students, and transgender persons domiciled in Karnataka.",
+      "Valid Karnataka address proof is required during travel."
+    ],
+    "documents": [
+      "Government photo ID with Karnataka address (Aadhaar, Voter ID, Driving Licence, or Passport)"
+    ],
+    "howToApply": [
+      "No separate registration is currently required to start using the service — check official site for any Shakti smart card updates.",
+      "Board any eligible ordinary or express state transport bus inside Karnataka.",
+      "Show your valid Karnataka photo ID to the bus conductor.",
+      "Collect your zero-fare ticket for the journey."
+    ],
+    "officialLink": "https://sevasindhugs.karnataka.gov.in/",
+    "helpline": "080-22221321",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["any"],
+      "genders": ["female"],
+      "minAge": 5,
+      "maxAge": 120,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["Karnataka"]
+    }
+  },
+  {
+    "id": "anna-bhagya",
+    "name": "Anna Bhagya Scheme (Karnataka)",
+    "nameKannada": "ಅನ್ನ ಭಾಗ್ಯ ಯೋಜನೆ (ಕರ್ನಾಟಕ)",
+    "level": "state",
+    "category": "Women & Child",
+    "helpType": "food",
+    "beneficiaries": ["low-income families", "women", "senior citizens"],
+    "benefitBadge": "Monthly food grains",
+    "shortDescription": "Karnataka food security guarantee providing free monthly food grains (or equivalent DBT support) to BPL and Antyodaya families.",
+    "benefits": "Monthly free food grain entitlement totaling 10 kg per eligible family member (combining central NFSA quota and state top-up as grains or cash equivalent). Check official site for latest distribution mode.",
+    "eligibility": [
+      "Holders of valid Karnataka BPL (Priority Household) or Antyodaya Anna Yojana (AAY) ration cards.",
+      "Family member e-KYC must be completed at the Fair Price Shop."
+    ],
+    "documents": [
+      "Karnataka BPL or Antyodaya Ration Card",
+      "Aadhaar Cards of all family members",
+      "Aadhaar-seeded bank passbook of head of household"
+    ],
+    "howToApply": [
+      "Check your ration card status on the Karnataka Food Department portal (ahara.kar.nic.in).",
+      "Complete biometric e-KYC for every listed member at your local Fair Price Shop (ration shop).",
+      "Collect monthly grains at the Fair Price Shop or check DBT credit status on ahara.kar.nic.in."
+    ],
+    "officialLink": "https://ahara.kar.nic.in/",
+    "helpline": "1967",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["any"],
+      "genders": ["any"],
+      "minAge": 0,
+      "maxAge": 120,
+      "maxIncome": 150000,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["Karnataka"]
+    }
+  },
+  {
+    "id": "nsp-scholarships",
+    "name": "National Scholarship Portal (NSP) Schemes",
+    "nameKannada": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (ಎನ್‌ಎಸ್‌ಪಿ)",
+    "level": "central",
+    "category": "Education",
+    "helpType": "scholarship",
+    "beneficiaries": ["students", "people with disabilities"],
+    "benefitBadge": "Annual scholarship",
+    "shortDescription": "Single official platform for central and state pre-matric, post-matric, and merit-based scholarships for students.",
+    "benefits": "Tuition assistance and maintenance allowance deposited directly into the student's Aadhaar-seeded bank account. Exact amount varies by course and scheme — check official site for latest rates.",
+    "eligibility": [
+      "Students enrolled in recognized schools, colleges, or universities in India.",
+      "Family income limits and minimum marks vary by specific scholarship (SC/ST/OBC/Minority/PwD/Merit)."
+    ],
+    "documents": [
+      "Aadhaar Card and OTR (One-Time Registration)",
+      "Previous year mark sheet",
+      "Income certificate & caste/disability certificate (if applicable)",
+      "Bonafide certificate from school/college",
+      "Aadhaar-linked bank passbook"
+    ],
+    "howToApply": [
+      "Visit scholarships.gov.in and complete One-Time Registration (OTR) using Aadhaar face-auth or mobile OTP.",
+      "Log in and view all scholarships you are eligible for.",
+      "Fill out academic details, upload documents, and submit before the deadline.",
+      "Ask your school/college nodal officer to verify the application online."
+    ],
+    "officialLink": "https://scholarships.gov.in/",
+    "helpline": "0120-6619540",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["student"],
+      "genders": ["any"],
+      "minAge": 6,
+      "maxAge": 35,
+      "maxIncome": 800000,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "vidyasiri-karnataka",
+    "name": "Vidyasiri Food & Accommodation Scheme (Karnataka)",
+    "nameKannada": "ವಿದ್ಯಾಸಿರಿ ಯೋಜನೆ (ಕರ್ನಾಟಕ)",
+    "level": "state",
+    "category": "Education",
+    "helpType": "scholarship",
+    "beneficiaries": ["students"],
+    "benefitBadge": "Monthly student stipend",
+    "shortDescription": "Karnataka scholarship stipend helping post-matric students from Backward Classes pay for food and lodging.",
+    "benefits": "Monthly stipend for up to 10 months per academic year for eligible students not staying in a government hostel. Check official SSP portal for current monthly stipend amount.",
+    "eligibility": [
+      "Permanent resident of Karnataka pursuing post-matric education (PUC, Diploma, Degree, PG, or professional course).",
+      "Belongs to eligible Backward Classes categories and meets family income limits.",
+      "Minimum 75% attendance required and student must not reside in a government hostel."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Caste and Income certificate (RD number)",
+      "Previous year mark sheet",
+      "College admission / fee receipt",
+      "Aadhaar-seeded bank account"
+    ],
+    "howToApply": [
+      "Visit Karnataka's State Scholarship Portal (ssp.postmatric.karnataka.gov.in).",
+      "Create an account with your Aadhaar number and link your SATS / college student ID.",
+      "Select the post-matric scholarship and Vidyasiri option.",
+      "Submit online and track e-attestation and payment status."
+    ],
+    "officialLink": "https://ssp.postmatric.karnataka.gov.in/",
+    "helpline": "080-35254757",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["student"],
+      "genders": ["any"],
+      "minAge": 15,
+      "maxAge": 30,
+      "maxIncome": 250000,
+      "categories": ["OBC", "SC", "ST"],
+      "states": ["Karnataka"]
+    }
+  },
+  {
+    "id": "pm-poshan",
+    "name": "PM POSHAN (Mid-Day Meal Scheme)",
+    "nameKannada": "ಪಿಎಂ ಪೋಷಣ್ (ಮಧ್ಯಾಹ್ನದ ಬಿಸಿಯೂಟ ಯೋಜನೆ)",
+    "level": "central",
+    "category": "Education",
+    "helpType": "food",
+    "beneficiaries": ["students", "children"],
+    "benefitBadge": "Free school meal",
+    "shortDescription": "Free nutritious hot cooked lunch provided every school day to children in government and aided schools.",
+    "benefits": "One balanced hot cooked meal per working school day meeting government calorie and protein norms for Balvatika to Class VIII students.",
+    "eligibility": [
+      "Children enrolled in government, local body, or government-aided schools from Balvatika (pre-primary) up to Class VIII."
+    ],
+    "documents": [
+      "No separate application form required; enrollment in an eligible school covers the student automatically."
+    ],
+    "howToApply": [
+      "Enroll your child in a participating government or government-aided school.",
+      "Meals are served daily at school without any fee.",
+      "Contact the school headmaster or School Development Management Committee (SDMC) for any quality feedback."
+    ],
+    "officialLink": "https://pmposhan.education.gov.in/",
+    "helpline": "Contact District Education Office",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["student"],
+      "genders": ["any"],
+      "minAge": 4,
+      "maxAge": 15,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "mgnrega",
+    "name": "MGNREGA (Rural Employment Guarantee)",
+    "nameKannada": "ಮನರೇಗಾ (ಗ್ರಾಮೀಣ ಉದ್ಯೋಗ ಖಾತರಿ ಯೋಜನೆ)",
+    "level": "central",
+    "category": "Employment & Skills",
+    "helpType": "money",
+    "beneficiaries": ["workers", "rural families", "women"],
+    "benefitBadge": "100 days guaranteed work",
+    "shortDescription": "Legal right guaranteeing up to 100 days of unskilled wage work per financial year to rural households.",
+    "benefits": "Paid unskilled wage work near your village with wages transferred directly to bank/post office accounts. Check official site for latest state-wise daily wage rate.",
+    "eligibility": [
+      "Adult members of any rural household willing to perform unskilled manual work.",
+      "At least one-third of beneficiaries are earmarked for women."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Address proof of village residence",
+      "Bank or Post Office passbook",
+      "Passport-size photographs"
+    ],
+    "howToApply": [
+      "Apply for a free Job Card at your local Gram Panchayat office.",
+      "Submit your household member details and photographs.",
+      "After receiving your Job Card, submit a written or online request whenever you need work.",
+      "Work is allotted within 15 days (or check official site for unemployment allowance rules)."
+    ],
+    "officialLink": "https://nrega.nic.in/",
+    "helpline": "Check State Helpline on nrega.nic.in",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["worker", "farmer", "unemployed", "homemaker"],
+      "genders": ["any"],
+      "minAge": 18,
+      "maxAge": 120,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "pmkvy",
+    "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+    "nameKannada": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಕೌಶಲ್ ವಿಕಾಸ್ ಯೋಜನೆ (ಪಿಎಂಕೆವಿವೈ)",
+    "level": "central",
+    "category": "Employment & Skills",
+    "helpType": "skill training",
+    "beneficiaries": ["students", "youth", "workers"],
+    "benefitBadge": "Free skill training",
+    "shortDescription": "Short-term, industry-relevant skill training and national certification to improve job readiness for Indian youth.",
+    "benefits": "Free classroom and practical skill training with government-recognized certification and job/apprenticeship linkages. Check official site for latest active phase courses.",
+    "eligibility": [
+      "Unemployed youth, school/college dropouts, or workers seeking upskilling/recognition of prior learning.",
+      "Must be an Indian citizen with a valid Aadhaar-linked bank account."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Bank passbook",
+      "Educational qualification proof (if applicable)",
+      "Passport-size photograph"
+    ],
+    "howToApply": [
+      "Visit Skill India Digital Hub (skillindiadigital.gov.in) or pmkvyofficial.org.",
+      "Search for approved training centres and free job-role courses near your district.",
+      "Register with Aadhaar OTP and enroll in a batch.",
+      "Attend classes and complete the final assessment to earn your certificate."
+    ],
+    "officialLink": "https://www.pmkvyofficial.org/",
+    "helpline": "8800055555",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["student", "unemployed", "worker"],
+      "genders": ["any"],
+      "minAge": 15,
+      "maxAge": 45,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "pm-vishwakarma",
+    "name": "PM Vishwakarma Yojana",
+    "nameKannada": "ಪಿಎಂ ವಿಶ್ವಕರ್ಮ ಯೋಜನೆ",
+    "level": "central",
+    "category": "Employment & Skills",
+    "helpType": "skill training",
+    "beneficiaries": ["workers", "artisans", "small business"],
+    "benefitBadge": "Training + tool support + loan",
+    "shortDescription": "Comprehensive support for traditional artisans and craftspeople across 18 trades including carpenters, weavers, goldsmiths, and tailors.",
+    "benefits": "Skill training with daily stipend, toolkit incentive, digital ID certificate, and access to concessional collateral-free credit. Check official site for current loan amounts and stipend rules.",
+    "eligibility": [
+      "Self-employed artisans/craftspeople working with hands and tools in one of 18 notified traditional family trades.",
+      "Minimum age 18 years; only one member per family may register.",
+      "Must not have availed similar credit-based self-employment loans under specified schemes in the past 5 years."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Ration Card / Family ID",
+      "Bank passbook",
+      "Mobile number linked with Aadhaar"
+    ],
+    "howToApply": [
+      "Visit your nearest Common Service Centre (CSC) to register for free on pmvishwakarma.gov.in.",
+      "Complete Aadhaar biometric verification and enter your trade details.",
+      "Applications undergo multi-stage verification by Gram Panchayat/ULB and district committees.",
+      "Once approved, receive your PM Vishwakarma certificate and begin training."
+    ],
+    "officialLink": "https://pmvishwakarma.gov.in/",
+    "helpline": "1800-267-7777",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["worker", "small business"],
+      "genders": ["any"],
+      "minAge": 18,
+      "maxAge": 70,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "yuva-nidhi",
+    "name": "Yuva Nidhi Scheme (Karnataka)",
+    "nameKannada": "ಯುವ ನಿಧಿ ಯೋಜನೆ (ಕರ್ನಾಟಕ)",
+    "level": "state",
+    "category": "Employment & Skills",
+    "helpType": "money",
+    "beneficiaries": ["students", "unemployed youth"],
+    "benefitBadge": "₹1,500–₹3,000 / month",
+    "shortDescription": "Karnataka state monthly unemployment allowance for eligible recent degree and diploma graduates seeking work.",
+    "benefits": "₹3,000 per month for eligible degree graduates and ₹1,500 per month for eligible diploma holders while unemployed (up to 2 years or until employed). Check official site for eligible graduation batch years.",
+    "eligibility": [
+      "Domiciled in Karnataka for at least 6 years.",
+      "Passed degree or diploma within the eligible academic year notified on the portal.",
+      "Unemployed for at least 6 months after passing and not enrolled in higher studies or receiving full-time salary."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Degree or Diploma provisional/final pass certificate (NAD/DigiLocker)",
+      "Domicile/study certificate (6 years in Karnataka)",
+      "Aadhaar-linked bank passbook"
+    ],
+    "howToApply": [
+      "Visit sevasindhugs.karnataka.gov.in or a Grama One / Karnataka One centre.",
+      "Select 'Yuva Nidhi' and verify your Aadhaar and graduation certificate details.",
+      "Complete the monthly self-declaration of unemployment status as required on the portal.",
+      "Receive monthly payments directly via DBT."
+    ],
+    "officialLink": "https://sevasindhugs.karnataka.gov.in/",
+    "helpline": "1800-599-9918",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["unemployed", "student"],
+      "genders": ["any"],
+      "minAge": 18,
+      "maxAge": 32,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["Karnataka"]
+    }
+  },
+  {
+    "id": "atal-pension",
+    "name": "Atal Pension Yojana (APY)",
+    "nameKannada": "ಅಟಲ್ ಪಿಂಚಣಿ ಯೋಜನೆ (ಎಪಿವೈ)",
+    "level": "central",
+    "category": "Senior Citizens",
+    "helpType": "pension",
+    "beneficiaries": ["workers", "senior citizens", "small business"],
+    "benefitBadge": "₹1,000–₹5,000 / month pension",
+    "shortDescription": "Voluntary retirement pension scheme helping unorganized sector workers build a guaranteed monthly income from age 60.",
+    "benefits": "Guaranteed monthly pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000 starting at age 60 depending on joining age and monthly contribution.",
+    "eligibility": [
+      "Indian citizen aged between 18 and 40 years at the time of joining.",
+      "Must hold an active savings bank or post office account.",
+      "Income tax payers are not eligible to enroll."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Active savings bank or post office passbook",
+      "Mobile number"
+    ],
+    "howToApply": [
+      "Visit your bank branch or use your bank's official net banking / mobile app.",
+      "Choose your desired guaranteed monthly pension slab (₹1,000 to ₹5,000).",
+      "Nominate a spouse/family member and authorize monthly auto-debit.",
+      "Download your PRAN (Permanent Retirement Account Number) statement via npscra.nsdl.co.in."
+    ],
+    "officialLink": "https://www.npscra.nsdl.co.in/",
+    "helpline": "1800-110-069",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["worker", "farmer", "small business", "homemaker", "unemployed"],
+      "genders": ["any"],
+      "minAge": 18,
+      "maxAge": 40,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "ignoaps",
+    "name": "Indira Gandhi National Old Age Pension (IGNOAPS)",
+    "nameKannada": "ಇಂದಿರಾ ಗಾಂಧಿ ರಾಷ್ಟ್ರೀಯ ವೃದ್ಧಾಪ್ಯ ಪಿಂಚಣಿ ಯೋಜನೆ",
+    "level": "central",
+    "category": "Senior Citizens",
+    "helpType": "pension",
+    "beneficiaries": ["senior citizens", "low-income families"],
+    "benefitBadge": "Monthly old-age pension",
+    "shortDescription": "Non-contributory monthly pension providing dignity and basic income security to elderly citizens from BPL households.",
+    "benefits": "Monthly central pension supplemented by state top-ups (total amount varies by state and age bracket, e.g., 60–79 vs 80+). Check official NSAP or state portal for current amount.",
+    "eligibility": [
+      "Indian citizen aged 60 years or older.",
+      "Must belong to a household living Below Poverty Line (BPL) as per notified criteria."
+    ],
+    "documents": [
+      "Aadhaar Card / Age proof",
+      "BPL Ration Card",
+      "Bank or Post Office passbook",
+      "Passport-size photograph"
+    ],
+    "howToApply": [
+      "Apply at your Gram Panchayat, Municipal office, Nada Kacheri (in Karnataka), or online via the state portal / UMANG app.",
+      "Submit proof of age, BPL status, and Aadhaar-linked bank details.",
+      "After field verification and sanction order, receive monthly pension via DBT."
+    ],
+    "officialLink": "https://nsap.nic.in/",
+    "helpline": "14567 (Elderline)",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["any"],
+      "genders": ["any"],
+      "minAge": 60,
+      "maxAge": 120,
+      "maxIncome": 120000,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "pm-mudra",
+    "name": "Pradhan Mantri Mudra Yojana (PMMY)",
+    "nameKannada": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಮುದ್ರಾ ಯೋಜನೆ (ಪಿಎಂಎಂವೈ)",
+    "level": "central",
+    "category": "Business/MSME",
+    "helpType": "loan",
+    "beneficiaries": ["small business", "women", "youth"],
+    "benefitBadge": "Collateral-free business loan",
+    "shortDescription": "Easy business loans without property collateral for small shops, micro-enterprises, and self-employed workers.",
+    "benefits": "Collateral-free business loans across Shishu, Kishor, and Tarun categories to start or grow non-farm enterprises. Check official site for latest loan limits (including Tarun Plus) and interest rates.",
+    "eligibility": [
+      "Any Indian citizen with a viable business plan for non-farm income generation (manufacturing, trading, or services).",
+      "No prior loan default history with banks."
+    ],
+    "documents": [
+      "Aadhaar Card / PAN Card",
+      "Address proof",
+      "Simple business plan / quotation for machinery or stock",
+      "Bank statements (if existing business)",
+      "Caste certificate (if applicable)"
+    ],
+    "howToApply": [
+      "Apply directly at a bank/NBFC branch or online via the official JanSamarth portal (jansamarth.in) or mudra.org.in.",
+      "Choose your loan category (Shishu / Kishor / Tarun).",
+      "Submit KYC and business quotation documents.",
+      "Sign the loan agreement once approved and begin repayments on schedule."
+    ],
+    "officialLink": "https://www.mudra.org.in/",
+    "helpline": "1800-180-1111",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["small business", "unemployed", "worker", "homemaker"],
+      "genders": ["any"],
+      "minAge": 18,
+      "maxAge": 65,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "pm-svanidhi",
+    "name": "PM SVANidhi (Street Vendors Loan)",
+    "nameKannada": "ಪಿಎಂ ಸ್ವನಿಧಿ (ಬೀದಿ ಬದಿ ವ್ಯಾಪಾರಿಗಳ ಸಾಲ ಯೋಜನೆ)",
+    "level": "central",
+    "category": "Business/MSME",
+    "helpType": "loan",
+    "beneficiaries": ["small business", "workers", "women"],
+    "benefitBadge": "Working capital micro-loan",
+    "shortDescription": "Affordable working capital loans with digital payment rewards to help urban street vendors grow their business.",
+    "benefits": "Progressive collateral-free working capital loan tranches on timely repayment, plus interest subsidy and cashback on digital UPI transactions. Check official site for current tranche limits.",
+    "eligibility": [
+      "Urban street vendors holding a Certificate of Vending / Identity Card issued by Urban Local Bodies (ULBs).",
+      "Vendors identified in ULB surveys or holding a Letter of Recommendation from their ULB/Town Vending Committee."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Vending Certificate / Vendor ID / Letter of Recommendation",
+      "Bank passbook",
+      "Mobile number linked with Aadhaar"
+    ],
+    "howToApply": [
+      "Visit pmsvanidhi.mohua.gov.in or your nearest CSC / municipal office.",
+      "Verify vendor eligibility status and complete Aadhaar e-KYC.",
+      "Select a preferred bank or lending institution.",
+      "Submit online and track sanction and disbursement status."
+    ],
+    "officialLink": "https://pmsvanidhi.mohua.gov.in/",
+    "helpline": "1800-111-979",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["small business", "worker"],
+      "genders": ["any"],
+      "minAge": 18,
+      "maxAge": 70,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "udid-card",
+    "name": "Unique Disability ID (UDID) Card",
+    "nameKannada": "ವಿಶಿಷ್ಟ ಅಂಗವಿಕಲತೆ ಗುರುತಿನ ಚೀಟಿ (ಯುಡಿಐಡಿ)",
+    "level": "central",
+    "category": "Disability",
+    "helpType": "subsidy",
+    "beneficiaries": ["people with disabilities", "students", "senior citizens"],
+    "benefitBadge": "Single national ID card",
+    "shortDescription": "Single nationwide digital identity card simplifying access to pensions, concessions, scholarships, and welfare schemes for persons with disabilities.",
+    "benefits": "Valid pan-India identity and disability certificate streamlining applications for central and state disability benefits without carrying multiple paper copies.",
+    "eligibility": [
+      "Any Indian citizen with a recognized disability under the Rights of Persons with Disabilities (RPwD) Act."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Existing disability certificate (if already issued)",
+      "Address proof",
+      "Passport-size photograph"
+    ],
+    "howToApply": [
+      "Visit the official Swavlamban portal (swavlambancard.gov.in).",
+      "Select 'Apply for Disability Certificate & UDID Card' and fill in personal and medical details.",
+      "Upload ID, address proof, and photo.",
+      "Attend medical assessment at the designated district hospital if required, then download your e-UDID card."
+    ],
+    "officialLink": "https://www.swavlambancard.gov.in/",
+    "helpline": "Check District Disability Welfare Office",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["any"],
+      "genders": ["any"],
+      "minAge": 0,
+      "maxAge": 120,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "adip-scheme",
+    "name": "ADIP Scheme (Assistive Devices for PwD)",
+    "nameKannada": "ಎಡಿಐಪಿ ಯೋಜನೆ (ಅಂಗವಿಕಲರಿಗೆ ಸಹಾಯಕ ಸಾಧನಗಳು)",
+    "level": "central",
+    "category": "Disability",
+    "helpType": "subsidy",
+    "beneficiaries": ["people with disabilities", "students", "senior citizens"],
+    "benefitBadge": "Free / subsidized aids",
+    "shortDescription": "Provides durable, modern assistive devices such as wheelchairs, tricycles, hearing aids, and Braille kits to eligible persons with disabilities.",
+    "benefits": "Full or partial subsidy on prescribed assistive aids and appliances based on monthly income slab. Check official site for current income thresholds and device cost limits.",
+    "eligibility": [
+      "Indian citizen of any age with at least 40% certified disability (UDID/disability certificate).",
+      "Monthly income must fall within notified scheme limits (check official site for current cap)."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "UDID Card / Disability Certificate (40% or above)",
+      "Income certificate from competent authority",
+      "Passport-size photographs"
+    ],
+    "howToApply": [
+      "Check official implementing agencies and assessment camp notices on disabilityaffairs.gov.in or alimco.in.",
+      "Attend the nearest ALIMCO / District Disability Rehabilitation Centre camp with your documents.",
+      "Doctors/specialists assess the right assistive device for your needs.",
+      "Receive the approved aid or appliance free/subsidized during distribution."
+    ],
+    "officialLink": "https://disabilityaffairs.gov.in/",
+    "helpline": "1800-180-5129 (ALIMCO)",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["any"],
+      "genders": ["any"],
+      "minAge": 0,
+      "maxAge": 120,
+      "maxIncome": 360000,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["all"]
+    }
+  },
+  {
+    "id": "mathrupoorna-karnataka",
+    "name": "Mathrupoorna Scheme (Karnataka)",
+    "nameKannada": "ಮಾತೃಪೂರ್ಣ ಯೋಜನೆ (ಕರ್ನಾಟಕ)",
+    "level": "state",
+    "category": "Women & Child",
+    "helpType": "food",
+    "beneficiaries": ["women", "pregnant women", "lactating mothers"],
+    "benefitBadge": "Free daily nutritious meal",
+    "shortDescription": "Provides one freshly cooked, nutritious hot meal every day at Anganwadi Centres for pregnant women and lactating mothers in Karnataka.",
+    "benefits": "One full hot cooked meal for 25 days a month at the local Anganwadi Centre (rice, sambar/dal, vegetables, boiled eggs or sprouts, 200 ml milk, and peanut chikki) for up to 15 months (pregnancy + 6 months post-delivery), plus Iron-Folic Acid (IFA) and calcium tablets and regular health check-ups.",
+    "eligibility": [
+      "Must be a permanent resident of Karnataka.",
+      "Must be a pregnant woman or lactating mother (up to 6 months after delivery).",
+      "Must be registered at the local Anganwadi Centre (check official site for latest category/menu updates)."
+    ],
+    "documents": [
+      "Aadhaar Card of the applicant",
+      "Mother and Child Protection (MCP) / Thayi Card",
+      "Ration Card (BPL or APL)",
+      "Karnataka address proof",
+      "Bank passbook details (if linking companion maternal DBT schemes)",
+      "Passport-size photographs"
+    ],
+    "howToApply": [
+      "Visit your nearest Anganwadi Centre as soon as pregnancy is confirmed, or contact your local ASHA / Anganwadi worker.",
+      "Submit copies of your Aadhaar Card, Ration Card, address proof, and pregnancy health record.",
+      "Complete registration to receive or update your Mother and Child Protection (MCP) Card.",
+      "Visit the Anganwadi Centre daily to receive your hot cooked meal, supplements, and health monitoring."
+    ],
+    "officialLink": "https://dwcd.karnataka.gov.in/",
+    "helpline": "Contact local Anganwadi Centre / ASHA worker",
+    "lastVerified": "2026-12-19",
+    "criteria": {
+      "occupations": ["any"],
+      "genders": ["female"],
+      "minAge": 18,
+      "maxAge": 50,
+      "maxIncome": null,
+      "categories": ["General", "OBC", "SC", "ST"],
+      "states": ["Karnataka"]
+    }
+  }
+]
